@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.2
+
+- openfilm.json no longer has `permissions.agent` and `permissions.project`, which 0.4.1 added for the old Community. OpenFilm 0.5 reads plugins and skills by one standard (openfilm.schema.json), which has neither, and `openfilm publish` refused the skill for them. The skill reaches no network address, so it declares no permissions. Nothing else changes.
+
 ## 0.4.1
 
 - openfilm.json declares its permissions, as the OpenFilm Community asks: the agent runs `scripts/beats.mjs` (which runs ffmpeg and ffprobe), and it reads the project and writes `beats/` and `film.html`. Nothing else changes.
